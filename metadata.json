@@ -1,0 +1,8 @@
+{
+  "name": "SdA Maquetación ikasNOVA estilos",
+  "description": "A high-end content styler for Moodle using the 'Modern Formation V7' design system. Transform raw text into beautifully formatted HTML/CSS blocks ready for LMS deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,10 @@
+/* Estilos para preservar viñetas y puntos en listados y enumeraciones */
+ul:not([style*="list-style"]) {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+}
+
+ol:not([style*="list-style"]) {
+  list-style-type: decimal;
+  padding-left: 1.25rem;
+}
